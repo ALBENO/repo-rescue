@@ -13,7 +13,7 @@ Getting Started
 
 Prerequisites
 
-Install Node.js and npm.
+Install Node.js and npm
 
 Installation
 
